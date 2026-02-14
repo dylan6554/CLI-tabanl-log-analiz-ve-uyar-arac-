@@ -1,0 +1,20 @@
+rules:
+  - id: ssh_failed
+    regex: "Failed password"
+    severity: high
+
+  - id: ssh_login
+    regex: "Accepted password"
+    severity: info
+
+  - id: http_get
+    regex: "GET /"
+    severity: info
+
+  - id: http_post
+    regex: "POST /"
+    severity: medium
+
+  - id: generic_failed
+    regex: "(?i)failed|error|panic"
+    severity: medium
